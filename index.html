@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIR Smart - Puskesmas Cempaka</title>
+  
+  <!-- PWA Meta Tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="https://res.cloudinary.com/dvovotsh7/image/upload/v1739953255/Logo_Puskesmas_Tanpa_Background_zr6pga.png">
+
+  <!-- Tailwind & Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Babel Standalone untuk menjalankan TSX secara langsung -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .fade-in { animation: fadeIn 0.5s ease-in-out; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+
+  <script>
+    /** 
+     * PENTING: Jangan ubah bagian ini. 
+     * Bagian ini memastikan aplikasi mencari API_KEY dari sistem (Vercel).
+     */
+    if (typeof window.process === 'undefined') {
+      window.process = { env: {} };
+    }
+    
+    // Jika API_KEY tidak terdeteksi dari sistem, kita biarkan kosong 
+    // agar bisa diisi lewat Environment Variables di Vercel Dashboard.
+    window.process.env = window.process.env || {};
+  </script>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "react/": "https://esm.sh/react@^19.2.3/",
+      "react": "https://esm.sh/react@^19.2.3",
+      "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+      "react-dom/client": "https://esm.sh/react-dom@^19.2.3/client",
+      "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+      "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+      "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.45.4",
+      "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+    }
+  }
+  </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-slate-50 text-slate-900 fade-in">
+  <div id="root">
+    <div class="h-screen flex items-center justify-center bg-slate-900 text-white">
+      <div class="text-center space-y-4">
+        <div class="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto"></div>
+        <p class="font-bold text-sm tracking-widest uppercase animate-pulse">Menghubungkan ke Cloud...</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="text/babel" data-type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

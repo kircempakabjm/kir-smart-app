@@ -1,0 +1,7 @@
+{
+  "name": "KIR Smart App",
+  "description": "A professional web-based application for managing health certificates (KIR) with master data management and automated reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

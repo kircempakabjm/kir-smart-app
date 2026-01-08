@@ -1,0 +1,23 @@
+
+{
+  "short_name": "KIR Smart",
+  "name": "KIR Smart Puskesmas Cempaka",
+  "icons": [
+    {
+      "src": "https://res.cloudinary.com/dvovotsh7/image/upload/v1739953255/Logo_Puskesmas_Tanpa_Background_zr6pga.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://res.cloudinary.com/dvovotsh7/image/upload/v1739953255/Logo_Puskesmas_Tanpa_Background_zr6pga.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#0f172a",
+  "display": "standalone",
+  "scope": "./",
+  "theme_color": "#2563eb",
+  "description": "Aplikasi Administrasi KIR Puskesmas Cempaka"
+}
